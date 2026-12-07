@@ -1,12 +1,14 @@
 import 'package:get/get.dart';
+import 'package:pas_flutter/pages/keranjang_page.dart';
+import 'package:pas_flutter/pages/login_page.dart';
+import 'package:pas_flutter/pages/main_menu_page.dart';
 import 'package:pas_flutter/pages/transaksi_page.dart';
-import 'pages/login_page.dart';
-import 'pages/main_menu_page.dart';
 
 class Routes {
   static const String login = '/login';
   static const String mainMenu = '/mainMenu';
   static const String transaksi = '/transaksi';
+  static const String keranjang = '/keranjang';
 
   static final myPages = [
     GetPage(
@@ -19,7 +21,11 @@ class Routes {
     ),
     GetPage(
       name: transaksi,
-      page: () => TransaksiPage(),
+      page: () => const TransaksiPage(),
+    ),
+    GetPage(
+      name: keranjang,
+      page: () => const KeranjangPage(),
     ),
   ];
 }

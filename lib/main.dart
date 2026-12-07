@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'controller/keranjang_controller.dart';
 import 'routes.dart';
 
 void main() {
@@ -15,6 +16,9 @@ class MyApp extends StatelessWidget {
       title: "Aplikasi Kuliner & Liga Inggris",
       debugShowCheckedModeBanner: false,
       initialRoute: Routes.login,
+      initialBinding: BindingsBuilder(() {
+        Get.put(KeranjangController(), permanent: true);
+      }),
       getPages: Routes.myPages,
     );
   }
